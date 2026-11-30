@@ -1,6 +1,6 @@
 {
-  "updated_date": "2026-11-29",
-  "updated_utc": "2026-11-29 14:48 UTC",
+  "updated_date": "2026-11-30",
+  "updated_utc": "2026-11-30 17:53 UTC",
   "stats": {
     "total_repos": 82,
     "total_stars": 14,
@@ -23,14 +23,14 @@
     },
     {
       "language": "Python",
-      "count": 14,
-      "percentage": 17.7,
+      "count": 13,
+      "percentage": 16.5,
       "color": "#3572A5"
     },
     {
       "language": "JavaScript",
-      "count": 6,
-      "percentage": 7.6,
+      "count": 7,
+      "percentage": 8.9,
       "color": "#F1E05A"
     },
     {
@@ -41,21 +41,21 @@
     },
     {
       "language": "C#",
-      "count": 4,
-      "percentage": 5.1,
+      "count": 3,
+      "percentage": 3.8,
       "color": "#178600"
+    },
+    {
+      "language": "Jupyter Notebook",
+      "count": 3,
+      "percentage": 3.8,
+      "color": "#29B5E8"
     },
     {
       "language": "C",
       "count": 2,
       "percentage": 2.5,
       "color": "#6E7681"
-    },
-    {
-      "language": "Jupyter Notebook",
-      "count": 2,
-      "percentage": 2.5,
-      "color": "#29B5E8"
     },
     {
       "language": "Kotlin",
@@ -87,19 +87,19 @@
     },
     {
       "name": "Data & AI",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Frontend & Demos",
       "count": 9
     },
     {
-      "name": "Other Projects",
+      "name": "Security & Auth",
       "count": 9
     },
     {
-      "name": "Security & Auth",
-      "count": 9
+      "name": "Other Projects",
+      "count": 8
     },
     {
       "name": "Backend & APIs",
@@ -325,7 +325,7 @@
       "forks": 0,
       "topics": [],
       "category": "Frontend & Demos",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "created_at": "2017-09-01"
     },
     {
@@ -342,7 +342,7 @@
         "github-config"
       ],
       "category": "Learning & Utilities",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "created_at": "2021-04-01"
     },
     {
@@ -356,7 +356,7 @@
       "forks": 0,
       "topics": [],
       "category": "Other Projects",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-11-29",
       "created_at": "2025-07-20"
     },
     {
@@ -1062,20 +1062,6 @@
       "created_at": "2018-12-20"
     },
     {
-      "name": "chatgpt-via-terminal",
-      "description": "A command-line interface for ChatGPT, offering tools to ask questions and rephrase text using the OpenAI API.",
-      "url": "https://github.com/sandeepkv93/chatgpt-via-terminal",
-      "demo": "",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "category": "Backend & APIs",
-      "pushed_at": "2023-04-27",
-      "created_at": "2023-03-30"
-    },
-    {
       "name": "Graph-Algorithms-In-Java",
       "description": "This repository contains implementations of graph algorithms in Java. The algorithms are implemented in a generic way, so they can be used with any type of graph.",
       "url": "https://github.com/sandeepkv93/Graph-Algorithms-In-Java",
@@ -1267,18 +1253,18 @@
       "created_at": "2016-09-25"
     },
     {
-      "name": "CSharp-Design-Patterns",
-      "description": "",
-      "url": "https://github.com/sandeepkv93/CSharp-Design-Patterns",
+      "name": "calorie-expert",
+      "description": "A responsive React web application providing detailed calorie and nutritional data for food items, recipe ingredients, and health-related calculators, using the Edamam API.",
+      "url": "https://github.com/sandeepkv93/calorie-expert",
       "demo": "",
-      "language": "C#",
-      "language_color": "#178600",
+      "language": "JavaScript",
+      "language_color": "#F1E05A",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "category": "Other Projects",
-      "pushed_at": "2020-11-26",
-      "created_at": "2020-11-25"
+      "category": "Backend & APIs",
+      "pushed_at": "2021-12-16",
+      "created_at": "2021-12-15"
     },
     {
       "name": "ds-and-algos-csharp",
@@ -1314,6 +1300,20 @@
       "category": "Other Projects",
       "pushed_at": "2019-01-07",
       "created_at": "2016-09-25"
+    },
+    {
+      "name": "fundraiser-analysis",
+      "description": "",
+      "url": "https://github.com/sandeepkv93/fundraiser-analysis",
+      "demo": "",
+      "language": "Jupyter Notebook",
+      "language_color": "#29B5E8",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "category": "Data & AI",
+      "pushed_at": "2018-12-07",
+      "created_at": "2018-11-09"
     },
     {
       "name": "learn-containers",

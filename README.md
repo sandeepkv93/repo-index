@@ -2,7 +2,7 @@
 
 A comprehensive, auto-synced catalog of my public GitHub repositories. Browse the interactive web catalog at [sandeepkv93.github.io/repo-index](https://sandeepkv93.github.io/repo-index/) or return to [sandeepkv93.github.io](https://sandeepkv93.github.io/).
 
-**Total Public Repositories:** 82 | **Total Stars:** 14 | **Last Updated:** November 29, 2026
+**Total Public Repositories:** 82 | **Total Stars:** 14 | **Last Updated:** November 30, 2026
 
 ---
 
@@ -12,12 +12,12 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 |----------|-------|------------|
 | Go | 25 | 31.6% |
 | Java | 17 | 21.5% |
-| Python | 14 | 17.7% |
-| JavaScript | 6 | 7.6% |
+| Python | 13 | 16.5% |
+| JavaScript | 7 | 8.9% |
 | TypeScript | 5 | 6.3% |
-| C# | 4 | 5.1% |
+| C# | 3 | 3.8% |
+| Jupyter Notebook | 3 | 3.8% |
 | C | 2 | 2.5% |
-| Jupyter Notebook | 2 | 2.5% |
 | Kotlin | 2 | 2.5% |
 | Shell | 1 | 1.3% |
 
@@ -77,7 +77,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 16 | [java-multi-threading](https://github.com/sandeepkv93/java-multi-threading) | Multithreading in Java | 0 | 0 |
 | 17 | [Blood-Report-Analyser](https://github.com/sandeepkv93/Blood-Report-Analyser) | An android application which helps a layman to understand the blood reports by capturing image of... | 0 | 0 |
 
-### Python Projects (14)
+### Python Projects (13)
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
@@ -90,13 +90,12 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 7 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
 | 8 | [learn-python](https://github.com/sandeepkv93/learn-python) | A collection of Python code examples and notes covering general concepts, type annotations, and a... | 0 | 0 |
 | 9 | [otel-metrics-simple-flask-app](https://github.com/sandeepkv93/otel-metrics-simple-flask-app) | A simple Flask application integrated with OpenTelemetry for metrics collection, demonstrating ho... | 0 | 0 |
-| 10 | [chatgpt-via-terminal](https://github.com/sandeepkv93/chatgpt-via-terminal) | A command-line interface for ChatGPT, offering tools to ask questions and rephrase text using the... | 0 | 0 |
-| 11 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | 0 | 0 |
-| 12 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | 0 | 0 |
-| 13 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | 0 | 0 |
-| 14 | [MultiQC](https://github.com/sandeepkv93/MultiQC) | A tool to aggregate bioinformatics results across many samples into a single report with interact... | 0 | 0 |
+| 10 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | 0 | 0 |
+| 11 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | 0 | 0 |
+| 12 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | 0 | 0 |
+| 13 | [MultiQC](https://github.com/sandeepkv93/MultiQC) | A tool to aggregate bioinformatics results across many samples into a single report with interact... | 0 | 0 |
 
-### JavaScript Projects (6)
+### JavaScript Projects (7)
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
@@ -105,7 +104,8 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 3 | [node-user-auth-starterkit](https://github.com/sandeepkv93/node-user-auth-starterkit) | A complete toolkit for developers aiming to swiftly implement a user authentication system using... | 0 | 0 |
 | 4 | [nodejs-udp-server-client](https://github.com/sandeepkv93/nodejs-udp-server-client) | NodeJS Simple UDP Server and Client Example | 0 | 1 |
 | 5 | [react-todolist](https://github.com/sandeepkv93/react-todolist) | A React.js to-do list web application with user authentication via social login, synchronized wit... | 0 | 0 |
-| 6 | [fhiranalytics](https://github.com/sandeepkv93/fhiranalytics) | Analytics on FHIR Data | 0 | 1 |
+| 6 | [calorie-expert](https://github.com/sandeepkv93/calorie-expert) | A responsive React web application providing detailed calorie and nutritional data for food items... | 0 | 0 |
+| 7 | [fhiranalytics](https://github.com/sandeepkv93/fhiranalytics) | Analytics on FHIR Data | 0 | 1 |
 
 ### TypeScript Projects (5)
 
@@ -117,16 +117,23 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 4 | [mermaid-to-png](https://github.com/sandeepkv93/mermaid-to-png) |  | 0 | 0 |
 | 5 | [document-analysis](https://github.com/sandeepkv93/document-analysis) |  | 0 | 0 |
 
-### C# Projects (4)
+### C# Projects (3)
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
 | 1 | [SpotVM-In-Azure-Using-C-Sharp](https://github.com/sandeepkv93/SpotVM-In-Azure-Using-C-Sharp) |  | 0 | 0 |
 | 2 | [WebAppWithRedisCache](https://github.com/sandeepkv93/WebAppWithRedisCache) | Simple Example of how Redis cache and InMemory Cache can be used in a ASP.NET Core Web API Project | 0 | 0 |
-| 3 | [CSharp-Design-Patterns](https://github.com/sandeepkv93/CSharp-Design-Patterns) |  | 0 | 0 |
-| 4 | [ds-and-algos-csharp](https://github.com/sandeepkv93/ds-and-algos-csharp) |  | 0 | 0 |
+| 3 | [ds-and-algos-csharp](https://github.com/sandeepkv93/ds-and-algos-csharp) |  | 0 | 0 |
 
-### Other & Multi-Language Projects (11)
+### Jupyter Notebook Projects (3)
+
+| S.No | Repository | Description | Stars | Forks |
+|------|------------|-------------|-------|-------|
+| 1 | [covid19-data-analysis](https://github.com/sandeepkv93/covid19-data-analysis) |  | 0 | 0 |
+| 2 | [fundraiser-analysis](https://github.com/sandeepkv93/fundraiser-analysis) |  | 0 | 0 |
+| 3 | [CSE-519-Data-Science-Fundamentals](https://github.com/sandeepkv93/CSE-519-Data-Science-Fundamentals) |  | 0 | 0 |
+
+### Other & Multi-Language Projects (9)
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
@@ -137,10 +144,8 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 5 | [CowsNBulls](https://github.com/sandeepkv93/CowsNBulls) | A modern Android implementation of the classic Bulls & Cows number guessing game, built with Jetp... | Kotlin | 0 | 0 |
 | 6 | [k8s-blue-green-webapp](https://github.com/sandeepkv93/k8s-blue-green-webapp) | A comprehensive implementation of blue-green deployment strategy using Kubernetes Services, Label... | Shell | 0 | 0 |
 | 7 | [skypeek](https://github.com/sandeepkv93/skypeek) | SkyPeek is a modern Android weather application that delivers real-time weather information throu... | Kotlin | 0 | 0 |
-| 8 | [covid19-data-analysis](https://github.com/sandeepkv93/covid19-data-analysis) |  | Jupyter Notebook | 0 | 0 |
-| 9 | [being-developer](https://github.com/sandeepkv93/being-developer) | A hub for software development and computer science, featuring experiments, detailed tutorials, a... | N/A | 0 | 0 |
-| 10 | [learn-containers](https://github.com/sandeepkv93/learn-containers) |  | N/A | 0 | 0 |
-| 11 | [CSE-519-Data-Science-Fundamentals](https://github.com/sandeepkv93/CSE-519-Data-Science-Fundamentals) |  | Jupyter Notebook | 0 | 0 |
+| 8 | [being-developer](https://github.com/sandeepkv93/being-developer) | A hub for software development and computer science, featuring experiments, detailed tutorials, a... | N/A | 0 | 0 |
+| 9 | [learn-containers](https://github.com/sandeepkv93/learn-containers) |  | N/A | 0 | 0 |
 
 ---
 
@@ -190,7 +195,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 15 | [otel-metrics-simple-flask-app](https://github.com/sandeepkv93/otel-metrics-simple-flask-app) | A simple Flask application integrated with OpenTelemetry for metrics collection, demonstrating ho... | Python | 0 | 0 |
 | 16 | [learn-containers](https://github.com/sandeepkv93/learn-containers) |  | N/A | 0 | 0 |
 
-### Data & AI (10)
+### Data & AI (11)
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
@@ -200,10 +205,11 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 4 | [covid19-data-analysis](https://github.com/sandeepkv93/covid19-data-analysis) |  | Jupyter Notebook | 0 | 0 |
 | 5 | [being-developer](https://github.com/sandeepkv93/being-developer) | A hub for software development and computer science, featuring experiments, detailed tutorials, a... | N/A | 0 | 0 |
 | 6 | [Graph-Algorithms-In-Java](https://github.com/sandeepkv93/Graph-Algorithms-In-Java) | This repository contains implementations of graph algorithms in Java. The algorithms are implemen... | Java | 0 | 0 |
-| 7 | [CSE-519-Data-Science-Fundamentals](https://github.com/sandeepkv93/CSE-519-Data-Science-Fundamentals) |  | Jupyter Notebook | 0 | 0 |
-| 8 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | Python | 0 | 0 |
-| 9 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | Python | 0 | 0 |
-| 10 | [fhiranalytics](https://github.com/sandeepkv93/fhiranalytics) | Analytics on FHIR Data | JavaScript | 0 | 1 |
+| 7 | [fundraiser-analysis](https://github.com/sandeepkv93/fundraiser-analysis) |  | Jupyter Notebook | 0 | 0 |
+| 8 | [CSE-519-Data-Science-Fundamentals](https://github.com/sandeepkv93/CSE-519-Data-Science-Fundamentals) |  | Jupyter Notebook | 0 | 0 |
+| 9 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | Python | 0 | 0 |
+| 10 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | Python | 0 | 0 |
+| 11 | [fhiranalytics](https://github.com/sandeepkv93/fhiranalytics) | Analytics on FHIR Data | JavaScript | 0 | 1 |
 
 ### Frontend & Demos (9)
 
@@ -219,20 +225,6 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 8 | [skypeek](https://github.com/sandeepkv93/skypeek) | SkyPeek is a modern Android weather application that delivers real-time weather information throu... | Kotlin | 0 | 0 |
 | 9 | [Java-Data-Structures-Syntax-For-Leetcode](https://github.com/sandeepkv93/Java-Data-Structures-Syntax-For-Leetcode) | A quick reference for the time complexities of various data structures in Java, useful for compet... | Java | 0 | 0 |
 
-### Other Projects (9)
-
-| S.No | Repository | Description | Language | Stars | Forks |
-|------|------------|-------------|----------|-------|-------|
-| 1 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | Python | 0 | 0 |
-| 2 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | TypeScript | 0 | 0 |
-| 3 | [network-programming](https://github.com/sandeepkv93/network-programming) |  | Go | 0 | 0 |
-| 4 | [SpotVM-In-Azure-Using-C-Sharp](https://github.com/sandeepkv93/SpotVM-In-Azure-Using-C-Sharp) |  | C# | 0 | 0 |
-| 5 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | Python | 0 | 0 |
-| 6 | [CSharp-Design-Patterns](https://github.com/sandeepkv93/CSharp-Design-Patterns) |  | C# | 0 | 0 |
-| 7 | [ds-and-algos-csharp](https://github.com/sandeepkv93/ds-and-algos-csharp) |  | C# | 0 | 0 |
-| 8 | [java-multi-threading](https://github.com/sandeepkv93/java-multi-threading) | Multithreading in Java | Java | 0 | 0 |
-| 9 | [MultiQC](https://github.com/sandeepkv93/MultiQC) | A tool to aggregate bioinformatics results across many samples into a single report with interact... | Python | 0 | 0 |
-
 ### Security & Auth (9)
 
 | S.No | Repository | Description | Language | Stars | Forks |
@@ -247,6 +239,19 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 8 | [node-user-auth-starterkit](https://github.com/sandeepkv93/node-user-auth-starterkit) | A complete toolkit for developers aiming to swiftly implement a user authentication system using... | JavaScript | 0 | 0 |
 | 9 | [react-todolist](https://github.com/sandeepkv93/react-todolist) | A React.js to-do list web application with user authentication via social login, synchronized wit... | JavaScript | 0 | 0 |
 
+### Other Projects (8)
+
+| S.No | Repository | Description | Language | Stars | Forks |
+|------|------------|-------------|----------|-------|-------|
+| 1 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | Python | 0 | 0 |
+| 2 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | TypeScript | 0 | 0 |
+| 3 | [network-programming](https://github.com/sandeepkv93/network-programming) |  | Go | 0 | 0 |
+| 4 | [SpotVM-In-Azure-Using-C-Sharp](https://github.com/sandeepkv93/SpotVM-In-Azure-Using-C-Sharp) |  | C# | 0 | 0 |
+| 5 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | Python | 0 | 0 |
+| 6 | [ds-and-algos-csharp](https://github.com/sandeepkv93/ds-and-algos-csharp) |  | C# | 0 | 0 |
+| 7 | [java-multi-threading](https://github.com/sandeepkv93/java-multi-threading) | Multithreading in Java | Java | 0 | 0 |
+| 8 | [MultiQC](https://github.com/sandeepkv93/MultiQC) | A tool to aggregate bioinformatics results across many samples into a single report with interact... | Python | 0 | 0 |
+
 ### Backend & APIs (7)
 
 | S.No | Repository | Description | Language | Stars | Forks |
@@ -254,10 +259,10 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 1 | [golang-grpc-client-streaming](https://github.com/sandeepkv93/golang-grpc-client-streaming) | A Go microservice demo showcasing gRPC client-side streaming for calculating the average of strea... | Go | 0 | 0 |
 | 2 | [golang-grpc-bidirectional-streaming](https://github.com/sandeepkv93/golang-grpc-bidirectional-streaming) | A Go microservice demo showcasing gRPC bidirectional streaming for real-time communication.   Sou... | Go | 0 | 0 |
 | 3 | [springboot-openapi-codegen-demo](https://github.com/sandeepkv93/springboot-openapi-codegen-demo) | A demo project showing contract-first API development using Spring Boot 3 and OpenAPI code genera... | Java | 0 | 0 |
-| 4 | [chatgpt-via-terminal](https://github.com/sandeepkv93/chatgpt-via-terminal) | A command-line interface for ChatGPT, offering tools to ask questions and rephrase text using the... | Python | 0 | 0 |
-| 5 | [springbootquickstart](https://github.com/sandeepkv93/springbootquickstart) | A quick start guide and explanation of Spring Boot, highlighting its benefits for building standa... | Java | 0 | 0 |
-| 6 | [WebAppWithRedisCache](https://github.com/sandeepkv93/WebAppWithRedisCache) | Simple Example of how Redis cache and InMemory Cache can be used in a ASP.NET Core Web API Project | C# | 0 | 0 |
-| 7 | [nodejs-udp-server-client](https://github.com/sandeepkv93/nodejs-udp-server-client) | NodeJS Simple UDP Server and Client Example | JavaScript | 0 | 1 |
+| 4 | [springbootquickstart](https://github.com/sandeepkv93/springbootquickstart) | A quick start guide and explanation of Spring Boot, highlighting its benefits for building standa... | Java | 0 | 0 |
+| 5 | [WebAppWithRedisCache](https://github.com/sandeepkv93/WebAppWithRedisCache) | Simple Example of how Redis cache and InMemory Cache can be used in a ASP.NET Core Web API Project | C# | 0 | 0 |
+| 6 | [nodejs-udp-server-client](https://github.com/sandeepkv93/nodejs-udp-server-client) | NodeJS Simple UDP Server and Client Example | JavaScript | 0 | 1 |
+| 7 | [calorie-expert](https://github.com/sandeepkv93/calorie-expert) | A responsive React web application providing detailed calorie and nutritional data for food items... | JavaScript | 0 | 0 |
 
 ### Learning & Utilities (4)
 
@@ -295,4 +300,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-11-29 14:48:13 UTC*
+*Last automated update: 2026-11-30 17:53:55 UTC*
