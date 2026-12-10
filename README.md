@@ -2,7 +2,7 @@
 
 A comprehensive, auto-synced catalog of my public GitHub repositories. Browse the interactive web catalog at [sandeepkv93.github.io/repo-index](https://sandeepkv93.github.io/repo-index/) or return to [sandeepkv93.github.io](https://sandeepkv93.github.io/).
 
-**Total Public Repositories:** 82 | **Total Stars:** 14 | **Last Updated:** December 09, 2026
+**Total Public Repositories:** 82 | **Total Stars:** 15 | **Last Updated:** December 10, 2026
 
 ---
 
@@ -29,7 +29,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
-| 1 | [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | A production-ready Go backend starter kit that provides secure auth and RBAC APIs, Redis-backed p... | 3 | 0 |
+| 1 | [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | A production-ready Go backend starter kit that provides secure auth and RBAC APIs, Redis-backed p... | 4 | 0 |
 | 2 | [go-observability-demo](https://github.com/sandeepkv93/go-observability-demo) | This repository demonstrates and compares multiple observability architectures for Go application... | 1 | 0 |
 | 3 | [kubernetes-autoscale-webapp](https://github.com/sandeepkv93/kubernetes-autoscale-webapp) | A production-ready Kubernetes HPA demo with React frontend, Go backend, PostgreSQL/Redis, auto-sc... | 1 | 0 |
 | 4 | [concurrency-in-golang](https://github.com/sandeepkv93/concurrency-in-golang) | Dive into the world of Golang concurrency with this repository! Featuring a range of experiments... | 1 | 0 |
@@ -178,7 +178,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
-| 1 | [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | A production-ready Go backend starter kit that provides secure auth and RBAC APIs, Redis-backed p... | Go | 3 | 0 |
+| 1 | [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | A production-ready Go backend starter kit that provides secure auth and RBAC APIs, Redis-backed p... | Go | 4 | 0 |
 | 2 | [go-observability-demo](https://github.com/sandeepkv93/go-observability-demo) | This repository demonstrates and compares multiple observability architectures for Go application... | Go | 1 | 0 |
 | 3 | [kubernetes-autoscale-webapp](https://github.com/sandeepkv93/kubernetes-autoscale-webapp) | A production-ready Kubernetes HPA demo with React frontend, Go backend, PostgreSQL/Redis, auto-sc... | Go | 1 | 0 |
 | 4 | [spring-boot-metrics-dashboard](https://github.com/sandeepkv93/spring-boot-metrics-dashboard) | A Spring Boot application demonstrating metrics collection and visualization using Spring Actuato... | Java | 1 | 0 |
@@ -279,7 +279,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | Repository | Stars | Language | Description |
 |------------|-------|----------|-------------|
-| [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | 3 | Go | A production-ready Go backend starter kit that provides secure auth and RBAC APIs,... |
+| [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | 4 | Go | A production-ready Go backend starter kit that provides secure auth and RBAC APIs,... |
 | [SBUnix](https://github.com/sandeepkv93/SBUnix) | 2 | C | CSE 506: A custom OS kernel built from scratch. Features multi-level paging, preem... |
 | [Dot-Files](https://github.com/sandeepkv93/Dot-Files) | 1 | Vim Script | .vimrc  .bashrc  .tmux.conf files! |
 | [go-observability-demo](https://github.com/sandeepkv93/go-observability-demo) | 1 | Go | This repository demonstrates and compares multiple observability architectures for... |
@@ -300,4 +300,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-12-09 19:44:49 UTC*
+*Last automated update: 2026-12-10 21:40:24 UTC*
