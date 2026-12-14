@@ -2,7 +2,7 @@
 
 A comprehensive, auto-synced catalog of my public GitHub repositories. Browse the interactive web catalog at [sandeepkv93.github.io/repo-index](https://sandeepkv93.github.io/repo-index/) or return to [sandeepkv93.github.io](https://sandeepkv93.github.io/).
 
-**Total Public Repositories:** 82 | **Total Stars:** 15 | **Last Updated:** December 13, 2026
+**Total Public Repositories:** 82 | **Total Stars:** 15 | **Last Updated:** December 14, 2026
 
 ---
 
@@ -81,13 +81,13 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
-| 1 | [sandeepkv93](https://github.com/sandeepkv93/sandeepkv93) | Config files for my GitHub profile. | 0 | 0 |
-| 2 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | 0 | 0 |
-| 3 | [workout-audio-coach](https://github.com/sandeepkv93/workout-audio-coach) | A Python script that generates an audio file to guide workouts by counting sets and reps with cus... | 0 | 0 |
-| 4 | [lps](https://github.com/sandeepkv93/lps) |  | 0 | 0 |
-| 5 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | 0 | 0 |
-| 6 | [otelviz](https://github.com/sandeepkv93/otelviz) | A modern, single-page Streamlit application for testing and visualizing OpenTelemetry Collector c... | 0 | 0 |
-| 7 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
+| 1 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
+| 2 | [sandeepkv93](https://github.com/sandeepkv93/sandeepkv93) | Config files for my GitHub profile. | 0 | 0 |
+| 3 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | 0 | 0 |
+| 4 | [workout-audio-coach](https://github.com/sandeepkv93/workout-audio-coach) | A Python script that generates an audio file to guide workouts by counting sets and reps with cus... | 0 | 0 |
+| 5 | [lps](https://github.com/sandeepkv93/lps) |  | 0 | 0 |
+| 6 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | 0 | 0 |
+| 7 | [otelviz](https://github.com/sandeepkv93/otelviz) | A modern, single-page Streamlit application for testing and visualizing OpenTelemetry Collector c... | 0 | 0 |
 | 8 | [learn-python](https://github.com/sandeepkv93/learn-python) | A collection of Python code examples and notes covering general concepts, type annotations, and a... | 0 | 0 |
 | 9 | [otel-metrics-simple-flask-app](https://github.com/sandeepkv93/otel-metrics-simple-flask-app) | A simple Flask application integrated with OpenTelemetry for metrics collection, demonstrating ho... | 0 | 0 |
 | 10 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | 0 | 0 |
@@ -199,8 +199,8 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
-| 1 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | Python | 0 | 0 |
-| 2 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | Python | 0 | 0 |
+| 1 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | Python | 0 | 0 |
+| 2 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | Python | 0 | 0 |
 | 3 | [document-analysis](https://github.com/sandeepkv93/document-analysis) |  | TypeScript | 0 | 0 |
 | 4 | [covid19-data-analysis](https://github.com/sandeepkv93/covid19-data-analysis) |  | Jupyter Notebook | 0 | 0 |
 | 5 | [being-developer](https://github.com/sandeepkv93/being-developer) | A hub for software development and computer science, featuring experiments, detailed tutorials, a... | N/A | 0 | 0 |
@@ -300,4 +300,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-12-13 20:39:32 UTC*
+*Last automated update: 2026-12-14 23:59:11 UTC*
