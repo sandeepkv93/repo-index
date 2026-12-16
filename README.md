@@ -2,7 +2,7 @@
 
 A comprehensive, auto-synced catalog of my public GitHub repositories. Browse the interactive web catalog at [sandeepkv93.github.io/repo-index](https://sandeepkv93.github.io/repo-index/) or return to [sandeepkv93.github.io](https://sandeepkv93.github.io/).
 
-**Total Public Repositories:** 82 | **Total Stars:** 15 | **Last Updated:** December 14, 2026
+**Total Public Repositories:** 82 | **Total Stars:** 16 | **Last Updated:** December 16, 2026
 
 ---
 
@@ -81,9 +81,9 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
-| 1 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
-| 2 | [sandeepkv93](https://github.com/sandeepkv93/sandeepkv93) | Config files for my GitHub profile. | 0 | 0 |
-| 3 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | 0 | 0 |
+| 1 | [sandeepkv93](https://github.com/sandeepkv93/sandeepkv93) | Config files for my GitHub profile. | 0 | 0 |
+| 2 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | 0 | 0 |
+| 3 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
 | 4 | [workout-audio-coach](https://github.com/sandeepkv93/workout-audio-coach) | A Python script that generates an audio file to guide workouts by counting sets and reps with cus... | 0 | 0 |
 | 5 | [lps](https://github.com/sandeepkv93/lps) |  | 0 | 0 |
 | 6 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | 0 | 0 |
@@ -111,7 +111,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
-| 1 | [distributed-systems-visualizer](https://github.com/sandeepkv93/distributed-systems-visualizer) | Interactive visual simulations for learning distributed systems, with step controls and in-page t... | 0 | 1 |
+| 1 | [distributed-systems-visualizer](https://github.com/sandeepkv93/distributed-systems-visualizer) | Interactive visual simulations for learning distributed systems, with step controls and in-page t... | 1 | 1 |
 | 2 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | 0 | 0 |
 | 3 | [retry-budget-validator](https://github.com/sandeepkv93/retry-budget-validator) | A production-quality TypeScript library and CLI to statically analyze declarative retry topologie... | 0 | 0 |
 | 4 | [mermaid-to-png](https://github.com/sandeepkv93/mermaid-to-png) |  | 0 | 0 |
@@ -155,9 +155,9 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
-| 1 | [concurrency-in-golang](https://github.com/sandeepkv93/concurrency-in-golang) | Dive into the world of Golang concurrency with this repository! Featuring a range of experiments... | Go | 1 | 0 |
-| 2 | [SimpleLoadBalancer](https://github.com/sandeepkv93/SimpleLoadBalancer) | A simple load balancer implementation using Spring Boot, featuring service discovery, health chec... | Java | 1 | 1 |
-| 3 | [distributed-systems-visualizer](https://github.com/sandeepkv93/distributed-systems-visualizer) | Interactive visual simulations for learning distributed systems, with step controls and in-page t... | TypeScript | 0 | 1 |
+| 1 | [distributed-systems-visualizer](https://github.com/sandeepkv93/distributed-systems-visualizer) | Interactive visual simulations for learning distributed systems, with step controls and in-page t... | TypeScript | 1 | 1 |
+| 2 | [concurrency-in-golang](https://github.com/sandeepkv93/concurrency-in-golang) | Dive into the world of Golang concurrency with this repository! Featuring a range of experiments... | Go | 1 | 0 |
+| 3 | [SimpleLoadBalancer](https://github.com/sandeepkv93/SimpleLoadBalancer) | A simple load balancer implementation using Spring Boot, featuring service discovery, health chec... | Java | 1 | 1 |
 | 4 | [retry-budget-validator](https://github.com/sandeepkv93/retry-budget-validator) | A production-quality TypeScript library and CLI to statically analyze declarative retry topologie... | TypeScript | 0 | 0 |
 | 5 | [raft-consensus](https://github.com/sandeepkv93/raft-consensus) | Raft distributed consensus algorithm from scratch in Go  -  leader election, log replication, sna... | Go | 0 | 0 |
 | 6 | [go-dependent-job-scheduler](https://github.com/sandeepkv93/go-dependent-job-scheduler) |  | Go | 0 | 0 |
@@ -281,6 +281,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 |------------|-------|----------|-------------|
 | [everything-backend-starter-kit](https://github.com/sandeepkv93/everything-backend-starter-kit) | 4 | Go | A production-ready Go backend starter kit that provides secure auth and RBAC APIs,... |
 | [SBUnix](https://github.com/sandeepkv93/SBUnix) | 2 | C | CSE 506: A custom OS kernel built from scratch. Features multi-level paging, preem... |
+| [distributed-systems-visualizer](https://github.com/sandeepkv93/distributed-systems-visualizer) | 1 | TypeScript | Interactive visual simulations for learning distributed systems, with step control... |
 | [Dot-Files](https://github.com/sandeepkv93/Dot-Files) | 1 | Vim Script | .vimrc  .bashrc  .tmux.conf files! |
 | [go-observability-demo](https://github.com/sandeepkv93/go-observability-demo) | 1 | Go | This repository demonstrates and compares multiple observability architectures for... |
 | [kubernetes-autoscale-webapp](https://github.com/sandeepkv93/kubernetes-autoscale-webapp) | 1 | Go | A production-ready Kubernetes HPA demo with React frontend, Go backend, PostgreSQL... |
@@ -288,7 +289,6 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | [spring-boot-metrics-dashboard](https://github.com/sandeepkv93/spring-boot-metrics-dashboard) | 1 | Java | A Spring Boot application demonstrating metrics collection and visualization using... |
 | [oidc-flow-demo](https://github.com/sandeepkv93/oidc-flow-demo) | 1 | JavaScript | Interactive visual guide to the OpenID Connect (OIDC) authentication flow. Explore... |
 | [SimpleLoadBalancer](https://github.com/sandeepkv93/SimpleLoadBalancer) | 1 | Java | A simple load balancer implementation using Spring Boot, featuring service discove... |
-| [git-tricks](https://github.com/sandeepkv93/git-tricks) | 1 | N/A |  |
 
 ---
 
@@ -300,4 +300,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-12-14 23:59:11 UTC*
+*Last automated update: 2026-12-16 01:45:43 UTC*
