@@ -300,4 +300,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-12-16 01:45:43 UTC*
+*Last automated update: 2026-12-16 16:30:15 UTC*
