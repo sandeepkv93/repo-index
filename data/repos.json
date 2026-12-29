@@ -1,8 +1,8 @@
 {
-  "updated_date": "2026-12-28",
-  "updated_utc": "2026-12-28 15:12 UTC",
+  "updated_date": "2026-12-29",
+  "updated_utc": "2026-12-29 14:17 UTC",
   "stats": {
-    "total_repos": 82,
+    "total_repos": 81,
     "total_stars": 15,
     "total_forks": 5,
     "total_languages": 11,
@@ -12,31 +12,31 @@
     {
       "language": "Go",
       "count": 25,
-      "percentage": 31.6,
+      "percentage": 32.1,
       "color": "#00ADD8"
     },
     {
       "language": "Java",
       "count": 17,
-      "percentage": 21.5,
+      "percentage": 21.8,
       "color": "#B07219"
     },
     {
       "language": "Python",
-      "count": 13,
-      "percentage": 16.5,
+      "count": 12,
+      "percentage": 15.4,
       "color": "#3572A5"
     },
     {
       "language": "JavaScript",
       "count": 7,
-      "percentage": 8.9,
+      "percentage": 9.0,
       "color": "#F1E05A"
     },
     {
       "language": "TypeScript",
       "count": 5,
-      "percentage": 6.3,
+      "percentage": 6.4,
       "color": "#3178C6"
     },
     {
@@ -54,13 +54,13 @@
     {
       "language": "C",
       "count": 2,
-      "percentage": 2.5,
+      "percentage": 2.6,
       "color": "#6E7681"
     },
     {
       "language": "Kotlin",
       "count": 2,
-      "percentage": 2.5,
+      "percentage": 2.6,
       "color": "#A97BFF"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "name": "Data & AI",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Frontend & Demos",
@@ -329,6 +329,20 @@
       "created_at": "2017-12-09"
     },
     {
+      "name": "credit-card-validator",
+      "description": "",
+      "url": "https://github.com/sandeepkv93/credit-card-validator",
+      "demo": "https://sandeepkv93.github.io/credit-card-validator/",
+      "language": "TypeScript",
+      "language_color": "#3178C6",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "category": "Other Projects",
+      "pushed_at": "2026-12-28",
+      "created_at": "2026-10-03"
+    },
+    {
       "name": "sandeepkv93.github.io",
       "description": "Portfolio Website",
       "url": "https://github.com/sandeepkv93/sandeepkv93.github.io",
@@ -339,7 +353,7 @@
       "forks": 0,
       "topics": [],
       "category": "Frontend & Demos",
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-28",
       "created_at": "2017-09-01"
     },
     {
@@ -356,7 +370,7 @@
         "github-config"
       ],
       "category": "Learning & Utilities",
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-28",
       "created_at": "2021-04-01"
     },
     {
@@ -370,7 +384,7 @@
       "forks": 0,
       "topics": [],
       "category": "Other Projects",
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-28",
       "created_at": "2025-07-20"
     },
     {
@@ -393,20 +407,6 @@
       "category": "Data & AI",
       "pushed_at": "2026-12-14",
       "created_at": "2025-06-07"
-    },
-    {
-      "name": "credit-card-validator",
-      "description": "",
-      "url": "https://github.com/sandeepkv93/credit-card-validator",
-      "demo": "https://sandeepkv93.github.io/credit-card-validator/",
-      "language": "TypeScript",
-      "language_color": "#3178C6",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "category": "Other Projects",
-      "pushed_at": "2026-11-27",
-      "created_at": "2026-10-03"
     },
     {
       "name": "workout-audio-coach",
@@ -721,20 +721,6 @@
       "category": "Frontend & Demos",
       "pushed_at": "2025-07-15",
       "created_at": "2025-06-16"
-    },
-    {
-      "name": "text2podcast",
-      "description": "Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech",
-      "url": "https://github.com/sandeepkv93/text2podcast",
-      "demo": "",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "category": "Data & AI",
-      "pushed_at": "2025-07-05",
-      "created_at": "2025-07-05"
     },
     {
       "name": "google-auth-app",

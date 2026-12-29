@@ -2,7 +2,7 @@
 
 A comprehensive, auto-synced catalog of my public GitHub repositories. Browse the interactive web catalog at [sandeepkv93.github.io/repo-index](https://sandeepkv93.github.io/repo-index/) or return to [sandeepkv93.github.io](https://sandeepkv93.github.io/).
 
-**Total Public Repositories:** 82 | **Total Stars:** 15 | **Last Updated:** December 28, 2026
+**Total Public Repositories:** 81 | **Total Stars:** 15 | **Last Updated:** December 29, 2026
 
 ---
 
@@ -10,15 +10,15 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | Language | Count | Percentage |
 |----------|-------|------------|
-| Go | 25 | 31.6% |
-| Java | 17 | 21.5% |
-| Python | 13 | 16.5% |
-| JavaScript | 7 | 8.9% |
-| TypeScript | 5 | 6.3% |
+| Go | 25 | 32.1% |
+| Java | 17 | 21.8% |
+| Python | 12 | 15.4% |
+| JavaScript | 7 | 9.0% |
+| TypeScript | 5 | 6.4% |
 | C# | 3 | 3.8% |
 | Jupyter Notebook | 3 | 3.8% |
-| C | 2 | 2.5% |
-| Kotlin | 2 | 2.5% |
+| C | 2 | 2.6% |
+| Kotlin | 2 | 2.6% |
 | Shell | 1 | 1.3% |
 
 ---
@@ -77,7 +77,7 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 16 | [java-multi-threading](https://github.com/sandeepkv93/java-multi-threading) | Multithreading in Java | 0 | 0 |
 | 17 | [Blood-Report-Analyser](https://github.com/sandeepkv93/Blood-Report-Analyser) | An android application which helps a layman to understand the blood reports by capturing image of... | 0 | 0 |
 
-### Python Projects (13)
+### Python Projects (12)
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
@@ -86,14 +86,13 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 3 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
 | 4 | [workout-audio-coach](https://github.com/sandeepkv93/workout-audio-coach) | A Python script that generates an audio file to guide workouts by counting sets and reps with cus... | 0 | 0 |
 | 5 | [lps](https://github.com/sandeepkv93/lps) |  | 0 | 0 |
-| 6 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | 0 | 0 |
-| 7 | [otelviz](https://github.com/sandeepkv93/otelviz) | A modern, single-page Streamlit application for testing and visualizing OpenTelemetry Collector c... | 0 | 0 |
-| 8 | [learn-python](https://github.com/sandeepkv93/learn-python) | A collection of Python code examples and notes covering general concepts, type annotations, and a... | 0 | 0 |
-| 9 | [otel-metrics-simple-flask-app](https://github.com/sandeepkv93/otel-metrics-simple-flask-app) | A simple Flask application integrated with OpenTelemetry for metrics collection, demonstrating ho... | 0 | 0 |
-| 10 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | 0 | 0 |
-| 11 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | 0 | 0 |
-| 12 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | 0 | 0 |
-| 13 | [MultiQC](https://github.com/sandeepkv93/MultiQC) | A tool to aggregate bioinformatics results across many samples into a single report with interact... | 0 | 0 |
+| 6 | [otelviz](https://github.com/sandeepkv93/otelviz) | A modern, single-page Streamlit application for testing and visualizing OpenTelemetry Collector c... | 0 | 0 |
+| 7 | [learn-python](https://github.com/sandeepkv93/learn-python) | A collection of Python code examples and notes covering general concepts, type annotations, and a... | 0 | 0 |
+| 8 | [otel-metrics-simple-flask-app](https://github.com/sandeepkv93/otel-metrics-simple-flask-app) | A simple Flask application integrated with OpenTelemetry for metrics collection, demonstrating ho... | 0 | 0 |
+| 9 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | 0 | 0 |
+| 10 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | 0 | 0 |
+| 11 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | 0 | 0 |
+| 12 | [MultiQC](https://github.com/sandeepkv93/MultiQC) | A tool to aggregate bioinformatics results across many samples into a single report with interact... | 0 | 0 |
 
 ### JavaScript Projects (7)
 
@@ -195,21 +194,20 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 | 15 | [otel-metrics-simple-flask-app](https://github.com/sandeepkv93/otel-metrics-simple-flask-app) | A simple Flask application integrated with OpenTelemetry for metrics collection, demonstrating ho... | Python | 0 | 0 |
 | 16 | [learn-containers](https://github.com/sandeepkv93/learn-containers) |  | N/A | 0 | 0 |
 
-### Data & AI (11)
+### Data & AI (10)
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
 | 1 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | Python | 0 | 0 |
-| 2 | [text2podcast](https://github.com/sandeepkv93/text2podcast) | Convert text scripts to multi-speaker podcasts using AI-powered text-to-speech | Python | 0 | 0 |
-| 3 | [document-analysis](https://github.com/sandeepkv93/document-analysis) |  | TypeScript | 0 | 0 |
-| 4 | [covid19-data-analysis](https://github.com/sandeepkv93/covid19-data-analysis) |  | Jupyter Notebook | 0 | 0 |
-| 5 | [being-developer](https://github.com/sandeepkv93/being-developer) | A hub for software development and computer science, featuring experiments, detailed tutorials, a... | N/A | 0 | 0 |
-| 6 | [Graph-Algorithms-In-Java](https://github.com/sandeepkv93/Graph-Algorithms-In-Java) | This repository contains implementations of graph algorithms in Java. The algorithms are implemen... | Java | 0 | 0 |
-| 7 | [fundraiser-analysis](https://github.com/sandeepkv93/fundraiser-analysis) |  | Jupyter Notebook | 0 | 0 |
-| 8 | [CSE-519-Data-Science-Fundamentals](https://github.com/sandeepkv93/CSE-519-Data-Science-Fundamentals) |  | Jupyter Notebook | 0 | 0 |
-| 9 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | Python | 0 | 0 |
-| 10 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | Python | 0 | 0 |
-| 11 | [fhiranalytics](https://github.com/sandeepkv93/fhiranalytics) | Analytics on FHIR Data | JavaScript | 0 | 1 |
+| 2 | [document-analysis](https://github.com/sandeepkv93/document-analysis) |  | TypeScript | 0 | 0 |
+| 3 | [covid19-data-analysis](https://github.com/sandeepkv93/covid19-data-analysis) |  | Jupyter Notebook | 0 | 0 |
+| 4 | [being-developer](https://github.com/sandeepkv93/being-developer) | A hub for software development and computer science, featuring experiments, detailed tutorials, a... | N/A | 0 | 0 |
+| 5 | [Graph-Algorithms-In-Java](https://github.com/sandeepkv93/Graph-Algorithms-In-Java) | This repository contains implementations of graph algorithms in Java. The algorithms are implemen... | Java | 0 | 0 |
+| 6 | [fundraiser-analysis](https://github.com/sandeepkv93/fundraiser-analysis) |  | Jupyter Notebook | 0 | 0 |
+| 7 | [CSE-519-Data-Science-Fundamentals](https://github.com/sandeepkv93/CSE-519-Data-Science-Fundamentals) |  | Jupyter Notebook | 0 | 0 |
+| 8 | [CSE537-Artificial-Intelligence-Stonybrook-University](https://github.com/sandeepkv93/CSE537-Artificial-Intelligence-Stonybrook-University) | Homework Assignments for CSE 537 - Artificial Intelligence Spring 2018 in Stony Brook University... | Python | 0 | 0 |
+| 9 | [sudoku-solver-comparitive-analysis](https://github.com/sandeepkv93/sudoku-solver-comparitive-analysis) | A comparative study of different algorithms like depth-first-search with backtracking and AC3, ge... | Python | 0 | 0 |
+| 10 | [fhiranalytics](https://github.com/sandeepkv93/fhiranalytics) | Analytics on FHIR Data | JavaScript | 0 | 1 |
 
 ### Frontend & Demos (9)
 
@@ -243,8 +241,8 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
-| 1 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | Python | 0 | 0 |
-| 2 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | TypeScript | 0 | 0 |
+| 1 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | TypeScript | 0 | 0 |
+| 2 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | Python | 0 | 0 |
 | 3 | [network-programming](https://github.com/sandeepkv93/network-programming) |  | Go | 0 | 0 |
 | 4 | [SpotVM-In-Azure-Using-C-Sharp](https://github.com/sandeepkv93/SpotVM-In-Azure-Using-C-Sharp) |  | C# | 0 | 0 |
 | 5 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | Python | 0 | 0 |
@@ -300,4 +298,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-12-28 15:12:30 UTC*
+*Last automated update: 2026-12-29 14:17:20 UTC*
