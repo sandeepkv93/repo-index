@@ -2,7 +2,7 @@
 
 A comprehensive, auto-synced catalog of my public GitHub repositories. Browse the interactive web catalog at [sandeepkv93.github.io/repo-index](https://sandeepkv93.github.io/repo-index/) or return to [sandeepkv93.github.io](https://sandeepkv93.github.io/).
 
-**Total Public Repositories:** 81 | **Total Stars:** 15 | **Last Updated:** December 29, 2026
+**Total Public Repositories:** 81 | **Total Stars:** 15 | **Last Updated:** December 30, 2026
 
 ---
 
@@ -81,9 +81,9 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Stars | Forks |
 |------|------------|-------------|-------|-------|
-| 1 | [sandeepkv93](https://github.com/sandeepkv93/sandeepkv93) | Config files for my GitHub profile. | 0 | 0 |
-| 2 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | 0 | 0 |
-| 3 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
+| 1 | [podgen](https://github.com/sandeepkv93/podgen) | 🎙️ AI-powered command-line tool that converts text scripts into professional podcast audio with m... | 0 | 0 |
+| 2 | [sandeepkv93](https://github.com/sandeepkv93/sandeepkv93) | Config files for my GitHub profile. | 0 | 0 |
+| 3 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | 0 | 0 |
 | 4 | [workout-audio-coach](https://github.com/sandeepkv93/workout-audio-coach) | A Python script that generates an audio file to guide workouts by counting sets and reps with cus... | 0 | 0 |
 | 5 | [lps](https://github.com/sandeepkv93/lps) |  | 0 | 0 |
 | 6 | [otelviz](https://github.com/sandeepkv93/otelviz) | A modern, single-page Streamlit application for testing and visualizing OpenTelemetry Collector c... | 0 | 0 |
@@ -241,8 +241,8 @@ A comprehensive, auto-synced catalog of my public GitHub repositories. Browse th
 
 | S.No | Repository | Description | Language | Stars | Forks |
 |------|------------|-------------|----------|-------|-------|
-| 1 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | TypeScript | 0 | 0 |
-| 2 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | Python | 0 | 0 |
+| 1 | [repo-index](https://github.com/sandeepkv93/repo-index) | A comprehensive index of all my GitHub repositories, categorized by programming language and topic | Python | 0 | 0 |
+| 2 | [credit-card-validator](https://github.com/sandeepkv93/credit-card-validator) |  | TypeScript | 0 | 0 |
 | 3 | [network-programming](https://github.com/sandeepkv93/network-programming) |  | Go | 0 | 0 |
 | 4 | [SpotVM-In-Azure-Using-C-Sharp](https://github.com/sandeepkv93/SpotVM-In-Azure-Using-C-Sharp) |  | C# | 0 | 0 |
 | 5 | [utility-scripts](https://github.com/sandeepkv93/utility-scripts) | Programs with various utilities | Python | 0 | 0 |
@@ -298,4 +298,4 @@ This catalog is updated automatically every day via GitHub Actions:
 - Updates `index.db` and exports `data/repos.json` for the interactive GitHub Pages catalog
 - Regenerates `README.md` with current statistics
 
-*Last automated update: 2026-12-29 14:17:20 UTC*
+*Last automated update: 2026-12-30 13:27:23 UTC*
